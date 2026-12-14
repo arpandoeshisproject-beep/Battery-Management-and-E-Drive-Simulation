@@ -1,0 +1,14 @@
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.slxc
+
+# Generated simulation folders
+slprj/
+codegen/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
