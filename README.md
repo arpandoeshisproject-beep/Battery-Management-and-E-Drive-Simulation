@@ -73,4 +73,3 @@ The `Video_Demonstration` folder contains the project demonstration.
 E-Drive: Electric Vehicle and Software Simulation  
 MyEquation – 45-Day Industrial Training Programme
 
-:::
