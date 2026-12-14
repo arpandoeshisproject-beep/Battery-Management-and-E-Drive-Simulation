@@ -1,4 +1,4 @@
-:::writing{variant="document" id="84261"}
+
 # Battery Management and E-Drive Simulation
 
 ## Project Overview
